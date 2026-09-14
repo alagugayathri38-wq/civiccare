@@ -1,0 +1,582 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.profile-container {
+    position: relative;
+
+    width: 100vw;
+    height: 100vh;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   PROFILE PAGE BACKGROUND
+   ========================================== */
+
+.profile-background {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background-image: url("../assets/civiccare-city.jpg");
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    filter: blur(1.5px);
+
+    transform: scale(1.02);
+
+    z-index: 0;
+}   
+.profile-container::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: rgba(20, 30, 40, 0.12);
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+.civiccare-logo {
+    position: absolute;
+
+    top: 35px;
+    left: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    z-index: 3;
+}
+
+.logo-image {
+    width: 46px;
+    height: 46px;
+
+    overflow: hidden;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+
+    border-radius: 50%;
+
+    border: 2px solid rgba(255, 255, 255, 0.95);
+
+    box-shadow:
+        0 4px 14px rgba(0, 0, 0, 0.22);
+}
+
+.logo-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transform: scale(1.22);
+}
+
+.civiccare-logo span {
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 27px;
+
+    font-weight: 700;
+
+    letter-spacing: -0.6px;
+
+    line-height: 1;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.profile-content {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding-top: 25px;
+}
+
+.profile-box {
+    width: 500px;
+
+    padding: 38px 42px;
+
+    background: rgba(25, 35, 45, 0.38);
+
+    border: 1px solid rgba(255, 255, 255, 0.55);
+
+    border-radius: 18px;
+
+    backdrop-filter: blur(9px);
+
+    -webkit-backdrop-filter: blur(9px);
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.25);
+}
+
+.profile-header {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    margin-bottom: 28px;
+}
+
+.profile-avatar {
+    width: 78px;
+    height: 78px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.94);
+
+    color: #29479a;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 31px;
+
+    font-weight: 700;
+
+    border: 3px solid rgba(255, 255, 255, 0.85);
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.20);
+}
+
+.profile-header h2 {
+    margin: 15px 0 4px;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 27px;
+
+    font-weight: 700;
+
+    color: #ffffff;
+
+    text-align: center;
+
+    text-shadow:
+        0 2px 7px rgba(0, 0, 0, 0.45);
+}
+
+.profile-header p {
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.90);
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    text-align: center;
+
+    text-shadow:
+        0 1px 5px rgba(0, 0, 0, 0.35);
+}
+
+.profile-details {
+    width: 100%;
+}
+
+.profile-item {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.profile-item:last-child {
+    border-bottom: none;
+}
+
+.profile-label {
+    color: rgba(255, 255, 255, 0.78);
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    white-space: nowrap;
+}
+
+.profile-value {
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    text-align: right;
+
+    word-break: break-word;
+
+    text-shadow:
+        0 1px 5px rgba(0, 0, 0, 0.35);
+}
+
+.profile-edit-input {
+    width: 60%;
+
+    height: 38px;
+
+    padding: 0 11px;
+
+    border: 1px solid rgba(255, 255, 255, 0.75);
+
+    border-radius: 7px;
+
+    outline: none;
+
+    background: rgba(255, 255, 255, 0.94);
+
+    color: #172033;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+}
+
+.profile-edit-input:focus {
+    border-color: #ffffff;
+
+    box-shadow:
+        0 0 0 2px rgba(255, 255, 255, 0.22);
+}
+
+.profile-edit-input:disabled {
+    opacity: 0.65;
+
+    cursor: not-allowed;
+}
+
+.profile-actions {
+    display: flex;
+
+    gap: 12px;
+
+    margin-top: 27px;
+}
+
+.profile-button {
+    flex: 1;
+
+    height: 45px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.edit-profile-button {
+    background: #29479a;
+
+    color: #ffffff;
+
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, 0.18);
+}
+
+.edit-profile-button:hover {
+    background: #213d8b;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 7px 16px rgba(0, 0, 0, 0.22);
+}
+
+.logout-button {
+    background: rgba(255, 255, 255, 0.92);
+
+    color: #26344d;
+
+    box-shadow:
+        0 5px 12px rgba(0, 0, 0, 0.14);
+}
+
+.logout-button:hover {
+    background: #ffffff;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 7px 16px rgba(0, 0, 0, 0.18);
+}
+
+.profile-button:disabled {
+    opacity: 0.65;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+.profile-status-message {
+    margin: 18px 0 0;
+
+    text-align: center;
+
+    color: rgba(255, 255, 255, 0.96);
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 500;
+
+    text-shadow:
+        0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.profile-message {
+    margin-top: 32px;
+
+    text-align: center;
+}
+
+.profile-message h1 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 19px;
+
+    font-weight: 500;
+
+    line-height: 1.5;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.profile-loading {
+    position: relative;
+
+    z-index: 3;
+
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 600px) {
+
+    .civiccare-logo {
+        top: 24px;
+        left: 24px;
+    }
+
+    .logo-image {
+        width: 42px;
+        height: 42px;
+    }
+
+    .civiccare-logo span {
+        font-size: 23px;
+    }
+
+    .profile-content {
+        padding: 90px 20px 20px;
+    }
+
+    .profile-box {
+        width: 100%;
+        max-width: 500px;
+
+        padding: 30px 25px;
+    }
+
+    .profile-avatar {
+        width: 70px;
+        height: 70px;
+
+        font-size: 28px;
+    }
+
+    .profile-header h2 {
+        font-size: 24px;
+    }
+
+    .profile-item {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 7px;
+    }
+
+    .profile-value {
+        width: 100%;
+
+        text-align: left;
+    }
+
+    .profile-edit-input {
+        width: 100%;
+    }
+
+    .profile-actions {
+        flex-direction: column;
+    }
+
+    .profile-message h1 {
+        font-size: 16px;
+    }
+    .citizen-profile-back {
+        top: 32px;
+        right: 24px;
+        font-size: 12px;
+    }
+}
+
+/* CITIZEN PROFILE BACK BUTTON */
+
+.citizen-profile-page {
+    padding-top: 0;
+}
+
+/* Back to Dashboard */
+
+.citizen-profile-back {
+    position: absolute;
+
+    top: 42px;
+    right: 55px;
+
+    z-index: 5;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: #ffffff;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    text-shadow:
+        0 2px 6px rgba(0, 0, 0, 0.45);
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.citizen-profile-back:hover {
+    color: #ffffff;
+
+    transform: translateX(-3px);
+
+    text-decoration: underline;
+}
+
+.profile-container:not(.citizen-profile-page) {
+    padding-top: 72px;
+}   

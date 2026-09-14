@@ -1,0 +1,560 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap');
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    padding: 0;
+
+    width: 100%;
+    min-height: 100%;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.login-container {
+    position: relative;
+
+    width: 100%;
+    min-height: 100vh;
+
+    overflow: hidden;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* =========================================
+   BACKGROUND IMAGE
+========================================= */
+
+.login-background {
+    position: fixed;
+
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+
+    background-image:
+        linear-gradient(
+            rgba(20, 40, 60, 0.14),
+            rgba(20, 40, 60, 0.14)
+        ),
+        url("../assets/civiccare-city.jpg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    /* Very light blur */
+    filter: blur(1px);
+
+    transform: scale(1.015);
+
+    z-index: 0;
+}
+
+
+/* =========================================
+   CIVICCARE LOGO CONTAINER
+========================================= */
+
+.civiccare-logo {
+    position: absolute;
+
+    top: 38px;
+    left: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+
+    z-index: 3;
+}
+
+
+/* =========================================
+   LOGO BOX
+========================================= */
+
+.logo-image {
+    width: 52px;
+    height: 52px;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: white;
+
+    border-radius: 50%;
+
+    border: 2px solid rgba(255, 255, 255, 0.95);
+
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
+
+/* =========================================
+   ACTUAL LOGO
+========================================= */
+
+.logo-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    /*
+       IMPORTANT:
+       Your logo.jpg contains empty space
+       around the actual symbol.
+
+       This enlarges the symbol inside
+       the logo box.
+    */
+
+    transform: scale(2.1);
+}
+
+
+
+
+.civiccare-logo span {
+    font-family: 'Manrope', sans-serif;
+    font-size: 29px;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    line-height: 1;
+    color: white;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+
+/* =========================================
+   CENTER CONTENT
+========================================= */
+
+.login-center {
+    position: relative;
+
+    z-index: 2;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 40px 20px;
+}
+
+
+.login-box {
+    width: 370px;
+
+    padding: 38px 38px 32px;
+
+    background: rgba(25, 35, 45, 0.38);
+
+    border: 1px solid rgba(255, 255, 255, 0.55);
+
+    border-radius: 18px;
+
+    backdrop-filter: blur(9px);
+
+    -webkit-backdrop-filter: blur(9px);
+
+    box-shadow:
+        0 18px 45px rgba(0, 0, 0, 0.25);
+}
+
+
+.login-box h2 {
+    margin: 0 0 7px;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 29px;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+
+    text-align: left;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 2px 7px rgba(0, 0, 0, 0.45);
+}
+
+.login-subtitle {
+    margin: 0 0 27px;
+
+    color: rgba(255, 255, 255, 0.92);
+
+    font-size: 13px;
+
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    text-shadow:
+        0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+/* =========================================
+   INPUT GROUP
+========================================= */
+
+.input-group {
+    display: flex;
+
+    flex-direction: column;
+
+    margin-bottom: 18px;
+}
+
+
+.input-group label {
+    margin-bottom: 7px;
+
+    color: #ffffff;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    text-shadow:
+        0 1px 5px rgba(0, 0, 0, 0.45);
+}
+
+
+
+.input-group input {
+    width: 100%;
+
+    height: 46px;
+
+    padding: 0 13px;
+
+    border: 1px solid rgba(255, 255, 255, 0.75);
+
+    border-radius: 8px;
+
+    background: rgba(255, 255, 255, 0.94);
+
+    color: #172033;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 13px;
+}
+
+
+
+/* =========================================
+   PLACEHOLDER
+========================================= */
+
+.input-group input::placeholder {
+    color: #7d8795;
+}
+
+
+/* =========================================
+   INPUT FOCUS
+========================================= */
+
+.input-group input:focus {
+    outline: none;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-color: white;
+
+    box-shadow:
+        0 0 0 3px rgba(255, 255, 255, 0.20);
+}
+
+
+/* =========================================
+   LOGIN BUTTON
+========================================= */
+
+.login-button {
+    width: 100%;
+
+    height: 46px;
+
+    margin-top: 3px;
+
+    padding: 0;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #1f3c88;
+
+    color: white;
+
+    font-family: 'Poppins', sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* =========================================
+   BUTTON HOVER
+========================================= */
+
+.login-button:hover {
+    background: #162d68;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 7px 16px rgba(0, 0, 0, 0.22);
+}
+
+
+/* =========================================
+   BUTTON ACTIVE
+========================================= */
+
+.login-button:active {
+    transform: translateY(0);
+
+    box-shadow: none;
+}
+
+.register-link {
+    margin: 21px 0 0;
+
+    color: rgba(255, 255, 255, 0.92);
+
+    font-size: 13px;
+
+    font-weight: 400;
+
+    text-align: center;
+
+    text-shadow:
+        0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+
+
+.register-link span {
+    color: #ffffff;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   REGISTER HOVER
+========================================= */
+
+.register-link span:hover {
+    opacity: 0.85;
+
+    text-decoration: underline;
+}
+
+
+.brand-message {
+    width: 100%;
+
+    margin-top: 42px;
+
+    text-align: center;
+}
+
+
+
+.brand-message {
+    width: 100%;
+
+    margin-top: 42px;
+
+    text-align: center;
+}
+
+
+.brand-message h1 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: 'Manrope', sans-serif;
+
+    font-size: 19px;
+
+    font-weight: 500;
+
+    letter-spacing: 0;
+
+    line-height: 1.5;
+
+    text-align: center;
+
+    text-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 700px) {
+
+    .civiccare-logo {
+        top: 28px;
+
+        left: 30px;
+
+        gap: 11px;
+    }
+
+
+    .logo-image {
+        width: 55px;
+
+        height: 55px;
+
+        border-radius: 14px;
+    }
+
+
+    .civiccare-logo span {
+        font-size: 26px;
+    }
+
+
+    .login-center {
+        padding: 120px 20px 40px;
+    }
+
+
+    .login-box {
+        width: 100%;
+
+        max-width: 370px;
+    }
+
+
+    .brand-message {
+        margin-top: 32px;
+    }
+
+
+    .brand-message h1 {
+        font-size: 17px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 450px) {
+
+    .civiccare-logo {
+        top: 22px;
+
+        left: 20px;
+
+        gap: 9px;
+    }
+
+
+    .logo-image {
+        width: 46px;
+
+        height: 46px;
+
+        border-radius: 12px;
+    }
+
+
+    .civiccare-logo span {
+        font-size: 22px;
+
+        letter-spacing: -0.5px;
+    }
+
+
+    .login-center {
+        padding: 100px 18px 35px;
+    }
+
+
+    .login-box {
+        width: 100%;
+
+        padding: 30px 25px 27px;
+
+        border-radius: 15px;
+    }
+
+
+    .login-box h2 {
+        font-size: 25px;
+    }
+
+
+    .login-subtitle {
+        font-size: 12px;
+    }
+
+
+    .brand-message {
+        margin-top: 28px;
+    }
+
+
+    .brand-message h1 {
+        font-size: 16px;
+    }
+}

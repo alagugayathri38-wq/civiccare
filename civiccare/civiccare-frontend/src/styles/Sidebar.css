@@ -1,0 +1,56 @@
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #0f172a;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    color: white;
+    margin-bottom: 40px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.sidebar a:hover {
+    background: #2563eb;
+}
+
+/* ============================= */
+/* Notification link */
+/* ============================= */
+
+.notification-link {
+    position: relative;
+}
+
+/* ============================= */
+/* Notification red dot */
+/* ============================= */
+
+.notification-dot {
+    position: absolute;
+
+    width: 10px;
+    height: 10px;
+
+    background-color: red;
+
+    border-radius: 50%;
+
+    top: 8px;
+    right: 12px;
+
+    display: block;
+
+    z-index: 9999;
+}

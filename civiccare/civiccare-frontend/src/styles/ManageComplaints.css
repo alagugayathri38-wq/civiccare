@@ -1,0 +1,530 @@
+
+/* =========================================================
+   ADMIN — MANAGE COMPLAINTS
+   All styles are scoped to .manage-container
+   ========================================================= */
+
+.manage-container {
+    min-height: 100vh;
+    margin-top: 72px;
+    padding: 34px 38px 50px;
+    background: #f5f9ff;
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.manage-container .manage-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.manage-container .manage-header h1 {
+    margin: 0;
+    padding-left: 12px;
+    border-left: 4px solid #22a06b;
+    color: #172f52;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.manage-container .manage-header p {
+    margin: 8px 0 0 12px;
+    color: #4d678d;
+    font-size: 15px;
+}
+
+/* =========================================================
+   TOTAL COMPLAINTS
+   ========================================================= */
+
+.manage-container .complaint-count {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-right: 5px;
+}
+
+.manage-container .count-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #e3efff;
+    color: #1670ed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.manage-container .complaint-count span {
+    display: block;
+    color: #60789a;
+    font-size: 12px;
+    margin-bottom: 3px;
+}
+
+.manage-container .complaint-count strong {
+    color: #172f52;
+    font-size: 22px;
+}
+
+/* =========================================================
+   SEARCH AND FILTER
+   ========================================================= */
+
+.manage-container .search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px;
+    margin-bottom: 28px;
+    background: white;
+    border: 1px solid #d8e6fa;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(31, 74, 125, 0.06);
+}
+
+.manage-container .search-input-wrapper {
+    position: relative;
+    flex: 1;
+}
+
+.manage-container .search-input-wrapper input {
+    width: 100%;
+    height: 44px;
+    box-sizing: border-box;
+    padding: 0 15px 0 42px;
+    border: 1px solid #d8e2f0;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    color: #243b5a;
+}
+
+.manage-container .search-input-wrapper input:focus {
+    border-color: #2777ed;
+    box-shadow: 0 0 0 3px rgba(39, 119, 237, 0.08);
+}
+
+.manage-container .search-input-wrapper input::placeholder {
+    color: #7890b0;
+}
+
+.manage-container .search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #46698f;
+    font-size: 24px;
+    z-index: 1;
+}
+
+.manage-container .search-box button {
+    height: 44px;
+    padding: 0 25px;
+    border: none;
+    border-radius: 8px;
+    background: #1475ed;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.manage-container .search-box button:hover {
+    background: #0964d5;
+}
+
+.manage-container .search-box select {
+    height: 44px;
+    min-width: 270px;
+    padding: 0 15px;
+    border: 1px solid #d8e2f0;
+    border-radius: 8px;
+    background: white;
+    color: #263f61;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+}
+
+/* =========================================================
+   COMPLAINT GRID
+   ========================================================= */
+
+.manage-container .complaints-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px 24px;
+}
+
+/* =========================================================
+   COMPLAINT CARD
+   ========================================================= */
+
+.manage-container .complaint-card {
+    overflow: hidden;
+    background: white;
+    border: 1px solid #dce8f7;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(30, 70, 115, 0.08);
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.manage-container .complaint-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 24px rgba(30, 70, 115, 0.13);
+}
+
+/* =========================================================
+   COMPLAINT IMAGE
+   ========================================================= */
+
+.manage-container .complaint-image {
+    position: relative;
+    height: 153px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.manage-container .image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(7, 21, 40, 0.30),
+        rgba(7, 21, 40, 0.05)
+    );
+}
+
+/* =========================================================
+   CATEGORY BADGE
+   ========================================================= */
+
+.manage-container .category-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 12px;
+    border-radius: 18px;
+    background: rgba(15, 34, 58, 0.88);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.manage-container .category-badge span {
+    font-size: 13px;
+}
+
+/* =========================================================
+   PRIORITY BADGE ON IMAGE
+   ========================================================= */
+
+.manage-container .image-priority {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 2;
+    padding: 7px 13px;
+    border-radius: 18px;
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.manage-container .image-priority.low {
+    background: #18a957;
+}
+
+.manage-container .image-priority.medium {
+    background: #f3ae24;
+}
+
+.manage-container .image-priority.high {
+    background: #f23659;
+}
+
+.manage-container .image-priority.critical {
+    background: #e7284e;
+}
+
+/* =========================================================
+   CARD CONTENT
+   ========================================================= */
+
+.manage-container .complaint-content {
+    padding: 17px 17px 16px;
+}
+
+.manage-container .complaint-content h2 {
+    margin: 0;
+    color: #1c3557;
+    font-size: 17px;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.manage-container .complaint-id {
+    margin-top: 5px;
+    color: #55749c;
+    font-size: 12px;
+}
+
+/* =========================================================
+   INFORMATION SECTION
+   ========================================================= */
+
+.manage-container .complaint-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.manage-container .info-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+}
+
+.manage-container .info-icon {
+    width: 31px;
+    height: 31px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+.manage-container .category-icon {
+    background: #e4f0ff;
+}
+
+.manage-container .priority-icon {
+    background: #fff0d8;
+    color: #ed9200;
+    font-size: 10px;
+}
+
+.manage-container .status-icon {
+    background: #e4f8ee;
+    color: #16a05b;
+}
+
+.manage-container .info-item span {
+    display: block;
+    margin-bottom: 3px;
+    color: #7187a4;
+    font-size: 10px;
+}
+
+.manage-container .info-item strong {
+    display: block;
+    color: #263e60;
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* =========================================================
+   PRIORITY TEXT
+   ========================================================= */
+
+.manage-container .priority-text.low {
+    color: #18a957 !important;
+}
+
+.manage-container .priority-text.medium {
+    color: #e89400 !important;
+}
+
+.manage-container .priority-text.high {
+    color: #ed3153 !important;
+}
+
+.manage-container .priority-text.critical {
+    color: #7b24d6 !important;
+}
+
+/* =========================================================
+   STATUS TEXT
+   ========================================================= */
+
+.manage-container .status-text.pending {
+    color: #ed3153 !important;
+}
+
+.manage-container .status-text.in_progress {
+    color: #1671e9 !important;
+}
+
+.manage-container .status-text.resolved {
+    color: #18a957 !important;
+}
+
+.manage-container .status-text.escalated {
+    color: #e93434 !important;
+}
+
+.manage-container .status-text.reopened {
+    color: #7b43db !important;
+}
+
+/* =========================================================
+   CARD FOOTER
+   ========================================================= */
+
+.manage-container .complaint-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 19px;
+}
+
+.manage-container .location {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-width: 0;
+}
+
+.manage-container .location-icon {
+    color: #2d6fc3;
+    font-size: 22px;
+}
+
+.manage-container .location span {
+    display: block;
+    color: #7187a4;
+    font-size: 10px;
+    margin-bottom: 3px;
+}
+
+.manage-container .location strong {
+    display: block;
+    max-width: 125px;
+    color: #263e60;
+    font-size: 11px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* =========================================================
+   PROCESS BUTTON
+   ========================================================= */
+
+.manage-container .process-btn {
+    flex-shrink: 0;
+    height: 38px;
+    padding: 0 15px;
+    border: none;
+    border-radius: 7px;
+    background: #1475ed;
+    color: white;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    transition: 0.2s;
+}
+
+.manage-container .process-btn span {
+    font-size: 17px;
+}
+
+.manage-container .process-btn:hover {
+    background: #0964d5;
+    transform: translateX(1px);
+}
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.manage-container .no-complaints {
+    padding: 50px;
+    text-align: center;
+    background: white;
+    border-radius: 12px;
+    color: #7187a4;
+    border: 1px solid #dce8f7;
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (max-width: 1200px) {
+
+    .manage-container .complaints-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    .manage-container {
+        width: 100%;
+        min-height: 100vh;
+        margin-top: 72px;
+        padding: 40px 28px;
+        box-sizing: border-box;
+        background: #f4f8fc;
+    }
+
+    .manage-container .manage-header {
+        align-items: flex-start;
+    }
+
+    .manage-container .complaint-count {
+        display: none;
+    }
+
+    .manage-container .search-box {
+        flex-wrap: wrap;
+    }
+
+    .manage-container .search-input-wrapper {
+        flex-basis: 100%;
+    }
+
+    .manage-container .search-box select {
+        flex: 1;
+        min-width: 180px;
+    }
+
+    .manage-container .complaints-grid {
+        grid-template-columns: 1fr;
+    }
+}

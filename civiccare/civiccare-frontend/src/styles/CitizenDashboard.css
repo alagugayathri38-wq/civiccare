@@ -1,0 +1,420 @@
+.citizen-container {
+    min-height: 100vh;
+    padding: 45px 6% 55px;
+    box-sizing: border-box;
+    background: #f4f8fc;
+}
+
+.citizen-welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 210px;
+    padding: 35px 45px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border: 1px solid #dce8f7;
+    border-radius: 18px;
+
+    box-shadow: 0 6px 22px rgba(30, 70, 115, 0.07);
+}
+
+.welcome-content {
+    max-width: 700px;
+}
+
+
+.welcome-label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #20a46a;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+}
+
+
+.welcome-content h1 {
+    margin: 0;
+
+    color: #172f52;
+
+    font-size: 34px;
+    font-weight: 700;
+
+    letter-spacing: -0.6px;
+}
+
+
+.welcome-content p {
+    margin: 10px 0 0;
+
+    color: #60789a;
+
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+.welcome-icon {
+    width: 82px;
+    height: 82px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: #e8f4ff;
+
+    border-radius: 20px;
+
+    color: #1675e8;
+
+    font-size: 38px;
+}
+
+
+/* ==========================================
+   SECTION HEADING
+   ========================================== */
+
+.citizen-section-heading {
+    margin: 38px 0 20px;
+}
+
+
+.citizen-section-heading span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #1675e8;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+
+.citizen-section-heading h2 {
+    margin: 0;
+
+    color: #172f52;
+
+    font-size: 22px;
+    font-weight: 700;
+}
+
+
+/* ==========================================
+   DASHBOARD CARDS
+   ========================================== */
+
+.dashboard-cards {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+
+/* ==========================================
+   INDIVIDUAL CARD
+   ========================================== */
+
+.dashboard-card {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    min-height: 145px;
+
+    padding: 25px 28px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border: 1px solid #dce8f7;
+    border-radius: 14px;
+
+    text-decoration: none;
+    color: inherit;
+
+    box-shadow: 0 5px 18px rgba(30, 70, 115, 0.06);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #bdd7f4;
+
+    box-shadow: 0 10px 25px rgba(30, 70, 115, 0.12);
+}
+
+
+/* ==========================================
+   CARD ICON
+   ========================================== */
+
+.card-icon {
+    position: relative;
+
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-right: 20px;
+
+    background: #e9f3ff;
+
+    border-radius: 14px;
+
+    color: #1675e8;
+
+    font-size: 24px;
+}
+
+
+/* ==========================================
+   CARD CONTENT
+   ========================================== */
+
+.card-content {
+    padding-right: 30px;
+}
+
+
+.card-content h2 {
+    margin: 0 0 7px;
+
+    color: #243d60;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+
+.card-content p {
+    margin: 0;
+
+    max-width: 430px;
+
+    color: #6b809c;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   CARD ARROW
+   ========================================== */
+
+.card-arrow {
+    position: absolute;
+
+    right: 22px;
+
+    color: #9bb1ca;
+
+    font-size: 15px;
+
+    transition:
+        transform 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.dashboard-card:hover .card-arrow {
+    transform: translateX(4px);
+
+    color: #1675e8;
+}
+
+
+/* ==========================================
+   REGISTER COMPLAINT
+   ========================================== */
+
+.register-card .card-icon {
+    background: #e9f8f0;
+
+    color: #20a46a;
+}
+
+
+.register-card:hover .card-arrow {
+    color: #20a46a;
+}
+
+
+/* ==========================================
+   NOTIFICATIONS
+   ========================================== */
+
+.notification-card {
+    position: relative;
+}
+
+
+.notification-icon {
+    position: relative;
+}
+
+
+/* ==========================================
+   NOTIFICATION DOT
+   ========================================== */
+
+.citizen-notification-dot {
+    position: absolute;
+
+    top: -3px;
+    right: -3px;
+
+    width: 10px;
+    height: 10px;
+
+    background-color: #ef4444;
+
+    border: 2px solid #ffffff;
+
+    border-radius: 50%;
+}
+
+
+/* ==========================================
+   NOTIFICATION CARD
+   ========================================== */
+
+.notification-card:hover .notification-icon {
+    background: #fff3e8;
+
+    color: #e89400;
+}
+
+
+/* ==========================================
+   TABLET
+   ========================================== */
+
+@media (max-width: 850px) {
+
+    .citizen-container {
+        padding: 35px 25px 45px;
+    }
+
+    .citizen-welcome {
+        padding: 30px;
+    }
+
+    .welcome-content h1 {
+        font-size: 30px;
+    }
+
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+   ========================================== */
+
+@media (max-width: 600px) {
+
+    .citizen-container {
+        padding: 25px 16px 35px;
+    }
+
+    .citizen-welcome {
+        min-height: auto;
+
+        padding: 25px;
+
+        align-items: flex-start;
+    }
+
+    .welcome-content h1 {
+        font-size: 26px;
+    }
+
+    .welcome-content p {
+        font-size: 13px;
+    }
+
+    .welcome-icon {
+        width: 55px;
+        height: 55px;
+
+        border-radius: 13px;
+
+        font-size: 25px;
+    }
+
+    .citizen-section-heading {
+        margin-top: 30px;
+    }
+
+    .citizen-section-heading h2 {
+        font-size: 19px;
+    }
+
+    .dashboard-card {
+        min-height: 125px;
+
+        padding: 20px;
+    }
+
+    .card-icon {
+        width: 48px;
+        height: 48px;
+
+        margin-right: 15px;
+
+        border-radius: 12px;
+
+        font-size: 20px;
+    }
+
+    .card-content h2 {
+        font-size: 15px;
+    }
+
+    .card-content p {
+        font-size: 12px;
+    }
+
+    .card-arrow {
+        right: 16px;
+    }
+
+}

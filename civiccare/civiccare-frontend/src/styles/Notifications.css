@@ -1,0 +1,226 @@
+/* ==========================================
+   NOTIFICATIONS PAGE
+   ========================================== */
+
+.notifications-container {
+    min-height: 100vh;
+    width: 100%;
+    padding: 105px 40px 50px;
+    box-sizing: border-box;
+    background: #f4f8fc;
+}
+
+
+/* ==========================================
+   PAGE HEADER
+   ========================================== */
+
+.notifications-container > h1 {
+    margin: 0 0 7px;
+    padding-left: 12px;
+    border-left: 4px solid #22a06b;
+    color: #172f52;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+
+/* ==========================================
+   EMPTY STATE
+   ========================================== */
+
+.notifications-container > h3 {
+    max-width: 1000px;
+    margin: 28px auto;
+    padding: 45px 20px;
+    box-sizing: border-box;
+
+    background: #ffffff;
+    border: 1px solid #dce8f7;
+    border-radius: 13px;
+
+    color: #7187a4;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+
+    box-shadow: 0 5px 18px rgba(30, 70, 115, 0.06);
+}
+
+
+/* ==========================================
+   NOTIFICATION CARD
+   ========================================== */
+
+.notification-card {
+    position: relative;
+
+    width: 100%;
+    max-width: 1000px;
+
+    margin: 16px auto;
+    padding: 20px 24px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border: 1px solid #dce8f7;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(30, 70, 115, 0.06);
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+/* ==========================================
+   HOVER
+   ========================================== */
+
+.notification-card:hover {
+    transform: translateY(-2px);
+
+    border-color: #bcd5f3;
+
+    box-shadow:
+        0 8px 22px rgba(30, 70, 115, 0.11);
+}
+
+
+/* ==========================================
+   NOTIFICATION MESSAGE
+   ========================================== */
+
+.notification-card h3 {
+    margin: 0;
+
+    padding-right: 25px;
+
+    color: #1d5fa7;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    line-height: 1.5;
+}
+
+
+/* ==========================================
+   OPTIONAL PARAGRAPH
+   ========================================== */
+
+.notification-card p {
+    margin: 8px 0 0;
+
+    color: #7187a4;
+
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* ==========================================
+   UNREAD DOT
+   ========================================== */
+
+.unread-dot {
+    display: inline-block;
+
+    width: 9px;
+    height: 9px;
+
+    margin-right: 9px;
+
+    background-color: #ef4444;
+
+    border-radius: 50%;
+
+    vertical-align: middle;
+}
+
+
+/* ==========================================
+   UNREAD NOTIFICATION
+   ========================================== */
+
+.notification-card.unread {
+    background: #f8fbff;
+
+    border-left: 4px solid #1675e8;
+
+    font-weight: 500;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
+
+@media (max-width: 800px) {
+
+    .notifications-container {
+        padding: 90px 25px 40px;
+    }
+
+    .notifications-container > h1 {
+        font-size: 27px;
+    }
+
+    .notification-card {
+        margin: 14px 0;
+        padding: 18px 19px;
+    }
+
+    .notification-card h3 {
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .notifications-container {
+        padding: 85px 16px 35px;
+    }
+
+    .notifications-container > h1 {
+        font-size: 24px;
+    }
+
+    .notification-card {
+        padding: 16px;
+    }
+}
+.back-dashboard-btn {
+    display: block;
+    width: fit-content;
+    margin: 0 0 18px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #29479a;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.back-dashboard-btn:hover {
+    background: transparent;
+    color: #213d8b;
+    text-decoration: underline;
+    transform: none;
+}
+.citizen-notifications-container {
+    padding-top: 35px;
+}
+.notifications-container.citizen-notifications-container {
+    padding-top: 20px !important;
+}
